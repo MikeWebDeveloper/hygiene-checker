@@ -1,0 +1,6 @@
+# Hygiene Checker — UK food hygiene ratings lookup (official FSA data)
+# Allow crawlers to index the lookup. Add the Sitemap line once a production
+# domain is chosen, e.g.: Sitemap: https://yourdomain/sitemap.xml
+
+User-agent: *
+Allow: /
